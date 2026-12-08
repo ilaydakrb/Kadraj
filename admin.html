@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yönetim | Kadraj</title>
+  <meta name="theme-color" content="#0b0e18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Kadraj ana sayfa">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg>
+      </span>
+      Kadraj
+    </a>
+
+    <nav class="primary-nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+        <li><a href="urunlerimiz.html">Ürünlerimiz</a></li>
+        <li><a href="birimlerimiz.html">Birimlerimiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="istatistik.html">İstatistik</a></li>
+        <li><a href="admin.html" class="is-active">Yönetim</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Yapımlarda ara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="misyon-vizyon.html">Misyon-Vizyon</a>
+    <a href="urunlerimiz.html">Ürünlerimiz</a>
+    <a href="birimlerimiz.html">Birimlerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="istatistik.html">İstatistik</a>
+    <a href="admin.html">Yönetim</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section section--tight admin-entry-section" id="admin-entry" aria-labelledby="admin-page-title">
+    <div class="wrap">
+      <div class="about-page-heading admin-page-heading">
+        <p class="eyebrow">Yönetim</p>
+        <h1 id="admin-page-title">Kadraj’ın perde arkası.</h1>
+        <p>Yönetim alanına giriş yapın.</p>
+      </div>
+
+      <section class="admin-entry-card" aria-labelledby="admin-entry-title">
+        <h2 id="admin-entry-title">Yönetim paneli</h2>
+        <p>İçerik ve sayfa yönetimi alanına erişmek için giriş yapın.</p>
+        <button class="btn-cta btn-primary" id="open-admin-login" type="button">Giriş yap</button>
+      </section>
+    </div>
+  </section>
+
+  <dialog class="admin-login-dialog" id="admin-login-dialog" aria-labelledby="admin-login-title">
+    <div class="admin-login-card">
+      <div class="admin-login-header">
+        <p class="eyebrow">Yönetim</p>
+        <button class="icon-btn admin-login-close" id="close-admin-login" type="button" aria-label="Giriş penceresini kapat">×</button>
+      </div>
+      <h2 id="admin-login-title">Yönetim paneli</h2>
+      <form id="admin-login-form">
+        <label class="contact-field" for="admin-username">
+          <span>Admin adı</span>
+          <input id="admin-username" name="username" type="text" autocomplete="username" required>
+        </label>
+        <label class="contact-field" for="admin-password">
+          <span>Şifre</span>
+          <input id="admin-password" name="password" type="password" autocomplete="current-password" inputmode="text" autocapitalize="off" spellcheck="false" required>
+        </label>
+        <button class="btn-cta btn-primary" type="submit">Giriş yap</button>
+        <p class="admin-login-status" id="admin-login-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </dialog>
+
+  <section class="section section--tight admin-dashboard" id="admin-dashboard" aria-label="Yönetim kontrol merkezi" hidden>
+    <div class="wrap">
+      <p class="admin-access-status" id="admin-access-status" role="status" aria-live="polite" hidden>Giriş başarılı.</p>
+      <div class="admin-control-banner">
+        <div>
+          <h2>İçerik kontrol merkezi</h2>
+          <p>Yapımları, duyuruları ve sayfa içeriklerini buradan düzenleyebilirsiniz.</p>
+        </div>
+        <div class="admin-banner-actions">
+          <a class="admin-secondary" href="istatistik.html">İstatistikleri gör ↗</a>
+          <button class="admin-secondary" id="close-admin" type="button">Çıkış yap</button>
+        </div>
+      </div>
+
+      <nav class="admin-tabs" aria-label="Yönetim bölümleri">
+        <button class="admin-tab is-active" type="button" data-admin-target="productions-workspace" aria-current="page">Yapımlar</button>
+        <button class="admin-tab" type="button" data-admin-target="production-details-workspace">Yapım detayları</button>
+        <button class="admin-tab" type="button" data-admin-target="announcements-workspace">Duyurular</button>
+        <button class="admin-tab" type="button" data-admin-target="page-content-workspace">Sayfa içerikleri</button>
+        <button class="admin-tab" type="button" data-admin-target="messages-workspace">Mesajlar</button>
+      </nav>
+
+      <div class="admin-workspace" id="productions-workspace">
+        <section class="admin-panel admin-editor" aria-labelledby="production-editor-heading">
+          <h2 id="production-editor-heading">Yeni kayıt</h2>
+          <form id="production-form">
+            <input name="id" type="hidden">
+            <label class="admin-field"><span>Yapım adı</span><input name="title" required></label>
+            <label class="admin-field"><span>İçerik tipi</span><select name="type"><option value="film">Film</option><option value="dizi">Dizi</option></select></label>
+            <label class="admin-field"><span>Tür</span><select name="genre" required><option value="" selected disabled>Tür seçin</option><option value="Gerilim">Gerilim</option><option value="Belgesel">Belgesel</option><option value="Komedi">Komedi</option><option value="Bilim Kurgu">Bilim Kurgu</option><option value="Drama">Drama</option><option value="Çocuk ve Aile">Çocuk ve Aile</option><option value="Müzik">Müzik</option><option value="Anime">Anime</option></select></label>
+            <label class="admin-field"><span>Yayın yılı</span><input name="year" type="number" min="1900" max="2100" value="2026" required></label>
+            <label class="admin-field"><span>Tanıtım yazısı</span><textarea name="description" rows="6"></textarea></label>
+            <label class="admin-field"><span>Görsel</span><select name="poster" id="production-poster">
+              <option value="img/hero.jpg">Gece Bulvarı görseli</option>
+              <option value="img/backdrop.jpg">Uzun Gerçek görseli</option>
+              <option value="img/spotlight.jpg">Mükemmeliyetçi görseli</option>
+              <option value="img/t4.jpg">Liman Salonu görseli</option>
+              <option value="img/t5.jpg">Mesai Sonrası Şehir görseli</option>
+              <option value="img/t6.jpg">Gümüş Perde Günlükleri görseli</option>
+            </select></label>
+            <label class="admin-field"><span>Bilgisayardan görsel seç</span><input id="production-image-file" type="file" accept="image/*"><small>İndirilenler klasöründen bir görsel seçebilir veya yukarıdaki hazır görsellerden birini kullanabilirsiniz.</small></label>
+            <img class="admin-poster-preview" id="poster-preview" src="img/hero.jpg" alt="Seçilen yapım görseli">
+            <div class="admin-form-actions"><button class="btn-cta btn-primary" id="save-production" type="submit">Kaydet</button><button class="admin-secondary" id="cancel-edit" type="button" hidden>Vazgeç</button></div>
+            <p class="admin-status" id="production-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="admin-panel admin-records" aria-labelledby="production-list-heading">
+          <h2 id="production-list-heading">Yapımlar (<span id="production-count">0</span>)</h2><div id="production-list" class="admin-record-list"></div>
+        </section>
+      </div>
+
+      <div class="admin-workspace" id="production-details-workspace" hidden>
+        <section class="admin-panel admin-editor" aria-labelledby="production-details-heading">
+          <h2 id="production-details-heading">Yapım ara</h2>
+          <label class="admin-field" for="details-production-search"><span>Film veya dizi adı</span><input id="details-production-search" type="search" placeholder="Yapım adını yazın..." autocomplete="off"></label>
+          <div id="details-production-suggestions" class="admin-record-list" role="listbox" aria-label="Yapım önerileri"></div>
+        </section>
+        <section class="admin-panel admin-editor" aria-labelledby="production-details-form-heading">
+          <h2 id="production-details-form-heading">Oyuncular ve sezonlar</h2>
+          <form id="production-details-form">
+            <div id="production-details-fields" hidden>
+              <label class="admin-field"><span>Oyuncular ve ekip (her satıra isim | rol)</span><textarea id="details-cast" rows="6" required></textarea></label>
+              <div id="details-season-fields">
+                <label class="admin-field"><span>Sezon sayısı</span><input id="details-season-count" type="number" min="0" max="10" value="2" required></label>
+                <div id="details-episode-counts" class="admin-season-counts"></div>
+                <div class="admin-episode-selection">
+                  <label class="admin-field"><span>Sezon seçin</span><select id="details-episode-season"></select></label>
+                  <label class="admin-field"><span>Bölüm seçin</span><select id="details-episode-number"></select></label>
+                </div>
+                <label class="admin-field"><span>Bölüm başlığı</span><input id="details-episode-title" type="text"></label>
+                <label class="admin-field"><span>Bölüm açıklaması</span><textarea id="details-episode-description" rows="4"></textarea></label>
+              </div>
+              <p class="admin-form-hint">Sezon ve bölüm seçtiğinizde kayıtlı başlık ve açıklama bu alanlara gelir. Yeni bölüm alanları boş başlar; kapaklar mevcut bölüm görselleri arasından rastgele atanır.</p>
+              <div class="admin-form-actions"><button class="btn-cta btn-primary" type="submit">Detayları kaydet</button></div>
+            </div>
+            <p class="admin-status" id="production-details-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+      </div>
+
+      <div class="admin-workspace" id="announcements-workspace" hidden>
+        <section class="admin-panel admin-editor" aria-labelledby="announcement-editor-heading">
+          <h2 id="announcement-editor-heading">Yeni duyuru</h2>
+          <form id="announcement-form">
+            <input name="id" type="hidden">
+            <label class="admin-field"><span>Başlık</span><input name="title" required></label>
+            <label class="admin-field"><span>Duyuru kategorisi</span><input name="category" placeholder="Örn. Seçki" required></label>
+            <label class="admin-field"><span>Yayın tarihi</span><input name="date" type="date" required></label>
+            <label class="admin-field"><span>İçerik</span><textarea name="content" rows="7" required></textarea></label>
+            <label class="admin-field"><span>Dosya ekleri</span><input id="announcement-attachments" type="file" accept=".pdf,.doc,.docx,image/*,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document" multiple><small>PDF, Word (.doc/.docx) veya resim ekleyebilirsiniz. En fazla 3 dosya; dosya başına 1 MB, toplam 2 MB.</small></label>
+            <div class="announcement-attachment-list" id="announcement-attachment-list" aria-live="polite"></div>
+            <div class="admin-form-actions"><button class="btn-cta btn-primary" type="submit">Kaydet</button><button class="admin-secondary" id="cancel-announcement-edit" type="button" hidden>Vazgeç</button></div>
+            <p class="admin-status" id="announcement-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="admin-panel admin-records" aria-labelledby="announcement-list-heading">
+          <h2 id="announcement-list-heading">Duyurular (<span id="announcement-count">0</span>)</h2><div id="announcement-list" class="admin-record-list"></div>
+        </section>
+      </div>
+
+      <div class="admin-workspace" id="page-content-workspace" hidden>
+        <section class="admin-panel admin-editor" aria-labelledby="page-editor-heading">
+          <div id="page-editor-prompt"><h2 id="page-editor-heading">Sayfa seçin</h2><p>Düzenlemek istediğiniz sayfanın yanındaki Düzenle düğmesine tıklayın.</p></div>
+          <form id="page-content-form" hidden>
+            <input name="id" type="hidden"><input name="section-index" type="hidden"><h2 id="page-form-heading">Sayfayı düzenle</h2>
+            <label class="admin-field"><span>Sayfa başlığı</span><input name="title" required></label>
+            <label class="admin-field"><span>Sayfa içeriği</span><textarea name="content" rows="12" required></textarea></label>
+            <div class="admin-form-actions"><button class="btn-cta btn-primary" type="submit">Kaydet</button><button class="admin-secondary" id="cancel-page-edit" type="button">Vazgeç</button></div>
+            <p class="admin-status" id="page-content-status" role="status" aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="admin-panel admin-records" aria-labelledby="page-content-list-heading">
+          <h2 id="page-content-list-heading">Sayfa içerikleri (<span id="page-content-count">3</span>)</h2><div id="page-content-list" class="admin-record-list"></div>
+        </section>
+      </div>
+
+      <div class="admin-workspace" id="messages-workspace" hidden>
+        <section class="admin-panel admin-messages" aria-labelledby="messages-heading">
+          <h2 id="messages-heading">Mesajlar (<span id="message-count">0</span>)</h2><div id="message-list" class="admin-message-list"><p class="admin-empty-messages">Henüz kayıt yok.</p></div>
+        </section>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Kadraj ana sayfa">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span>
+          Kadraj
+        </a>
+        <p>Bir sahne. Bir hikâye. Bakışını değiştiren bir dünya.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <label for="nlEmail">Yeni hikâyelerden haberdar olun</label>
+          <div class="newsletter__field">
+            <input type="email" id="nlEmail" name="email" placeholder="ornek@eposta.com" autocomplete="email" required aria-describedby="nlMsg">
+            <button class="btn-cta btn-primary" type="submit">Kaydol</button>
+          </div>
+          <p class="newsletter__msg" id="nlMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <nav class="footer-col" aria-label="Yapımlar">
+        <h4>Yapımlar</h4>
+        <a href="#trending">Seçkiden yapımlar</a>
+        <a href="#genres">Türlere göre keşfet</a>
+        <a href="#spotlight">Editörün seçkisi</a>
+        <a href="#spotlight">Öne çıkan hikâye</a>
+        <a href="urunlerimiz.html">Tüm yapımlar</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Keşfet">
+        <h4>Keşfet</h4>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="misyon-vizyon.html">Misyon-Vizyon</a>
+        <a href="urunlerimiz.html">Ürünlerimiz</a>
+        <a href="birimlerimiz.html">Birimlerimiz</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Bize ulaşın">
+        <h4>Bize ulaşın</h4>
+        <a href="iletisim.html">İletişim</a>
+        <a href="istatistik.html">İstatistik</a>
+        <a href="admin.html">Yönetim paneli</a>
+        <a href="misyon-vizyon.html">Misyon ve vizyonumuz</a>
+        <a href="iletisim.html">Bize yazın</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="credit">© 2026 Kadraj. Eğitim amaçlı kurgusal film ve dizi tanıtım projesi. Video yayını ve satış yapılmaz.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Kadraj X hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3L18.9 2Zm-2.4 18h1.9L7.6 4H5.6l10.9 16Z"/></svg></a>
+        <a href="#" aria-label="Kadraj Instagram hesabı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="Kadraj YouTube hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.4-.4-5a2.6 2.6 0 0 0-1.8-1.8C19 4.8 12 4.8 12 4.8s-7 0-8.8.4A2.6 2.6 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a2.6 2.6 0 0 0 1.8 1.8c1.8.4 8.8.4 8.8.4s7 0 8.8-.4A2.6 2.6 0 0 0 22.6 17c.4-1.6.4-5 .4-5ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+        <a href="#" aria-label="Kadraj TikTok hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.3 1.7 3.9 4 4.1v2.7c-1.4.1-2.7-.3-4-1v6.4a5.9 5.9 0 1 1-5.9-5.9c.3 0 .6 0 .9.1v2.9a3 3 0 1 0 2.1 2.9V3h2.9Z"/></svg></a>
+      </div>
+      <select class="lang-select" aria-label="Dil">
+        <option>Türkçe</option>
+      </select>
+    </div>
+  </div>
+</footer>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
