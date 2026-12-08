@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tasar&#305;m ve Teknoloji | Kadraj</title>
+  <meta name="theme-color" content="#0b0e18">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-managed-page="birimlerimiz">
+<a class="skip-link" href="#main">İçeriğe geç</a>
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Kadraj ana sayfa">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg>
+      </span>
+      Kadraj
+    </a>
+
+    <nav class="primary-nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+        <li><a href="urunlerimiz.html">Ürünlerimiz</a></li>
+        <li><a href="birimlerimiz.html" class="is-active">Birimlerimiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="istatistik.html">İstatistik</a></li>
+        <li><a href="admin.html">Yönetim</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Yapımlarda ara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="misyon-vizyon.html">Misyon-Vizyon</a>
+    <a href="urunlerimiz.html">Ürünlerimiz</a>
+    <a href="birimlerimiz.html">Birimlerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="istatistik.html">İstatistik</a>
+    <a href="admin.html">Yönetim</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="section section--tight about-page-section institutional-page-section" aria-labelledby="detail-page-title">
+    <div class="wrap">
+      <div class="about-page-heading reveal">
+        <p class="eyebrow">Birimlerimiz</p>
+        <h1 id="detail-page-title">Tasar&#305;m ve Teknoloji</h1>
+      </div>
+      <div class="about-page-layout">
+        <figure class="about-page-visual reveal">
+          <img src="img/hero.jpg" alt="Gece ışıklarıyla aydınlanan bir şehir sokağı" width="900" height="1100">
+        </figure>
+        <div class="about-page-copy reveal" data-delay="1">
+          <p>Sitenin mobil uyumunu, sayfa d&#252;zenini ve i&#231;erik y&#246;netimini geli&#351;tiririz. Farkl&#305; ekranlarda rahat kullan&#305;labilen bir yap&#305; kurar; sayfalardaki bilgilerin tutarl&#305;, d&#252;zenli ve kolay ula&#351;&#305;labilir olmas&#305;n&#305; destekleriz.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Kadraj ana sayfa">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span>
+          Kadraj
+        </a>
+        <p>Bir sahne. Bir hikâye. Bakışını değiştiren bir dünya.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <label for="nlEmail">Yeni hikâyelerden haberdar olun</label>
+          <div class="newsletter__field">
+            <input type="email" id="nlEmail" name="email" placeholder="ornek@eposta.com" autocomplete="email" required aria-describedby="nlMsg">
+            <button class="btn-cta btn-primary" type="submit">Kaydol</button>
+          </div>
+          <p class="newsletter__msg" id="nlMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <nav class="footer-col" aria-label="Yapımlar">
+        <h4>Yapımlar</h4>
+        <a href="#trending">Seçkiden yapımlar</a>
+        <a href="#genres">Türlere göre keşfet</a>
+        <a href="#spotlight">Editörün seçkisi</a>
+        <a href="#spotlight">Öne çıkan hikâye</a>
+        <a href="urunlerimiz.html">Tüm yapımlar</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Keşfet">
+        <h4>Keşfet</h4>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="misyon-vizyon.html">Misyon-Vizyon</a>
+        <a href="urunlerimiz.html">Ürünlerimiz</a>
+        <a href="birimlerimiz.html">Birimlerimiz</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Bize ulaşın">
+        <h4>Bize ulaşın</h4>
+        <a href="iletisim.html">İletişim</a>
+        <a href="istatistik.html">İstatistik</a>
+        <a href="admin.html">Yönetim paneli</a>
+        <a href="misyon-vizyon.html">Misyon ve vizyonumuz</a>
+        <a href="iletisim.html">Bize yazın</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="credit">© 2026 Kadraj. Eğitim amaçlı kurgusal film ve dizi tanıtım projesi. Video yayını ve satış yapılmaz.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Kadraj X hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3L18.9 2Zm-2.4 18h1.9L7.6 4H5.6l10.9 16Z"/></svg></a>
+        <a href="#" aria-label="Kadraj Instagram hesabı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="Kadraj YouTube hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.4-.4-5a2.6 2.6 0 0 0-1.8-1.8C19 4.8 12 4.8 12 4.8s-7 0-8.8.4A2.6 2.6 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a2.6 2.6 0 0 0 1.8 1.8c1.8.4 8.8.4 8.8.4s7 0 8.8-.4A2.6 2.6 0 0 0 22.6 17c.4-1.6.4-5 .4-5ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+        <a href="#" aria-label="Kadraj TikTok hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.3 1.7 3.9 4 4.1v2.7c-1.4.1-2.7-.3-4-1v6.4a5.9 5.9 0 1 1-5.9-5.9c.3 0 .6 0 .9.1v2.9a3 3 0 1 0 2.1 2.9V3h2.9Z"/></svg></a>
+      </div>
+      <select class="lang-select" aria-label="Dil">
+        <option>Türkçe</option>
+      </select>
+    </div>
+  </div>
+</footer>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
