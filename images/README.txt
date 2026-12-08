@@ -1,0 +1,1 @@
+Afiş ve diğer görselleri bu klasöre ekleyeceğiz.
