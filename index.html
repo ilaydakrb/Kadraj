@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kadraj | Sinema ve Hikâyeler</title>
+  <meta name="description" content="Kadraj: film ve dizi hikâyelerini keşfetme ve tanıtım projesi.">
+  <meta name="theme-color" content="#0b0e18">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kadraj | Sinema ve Hikâyeler">
+  <meta property="og:description" content="Film ve dizi hikâyelerini keşfetmek için Kadraj arayüzü.">
+  <meta property="og:image" content="img/hero.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<!-- ========================= HEADER ========================= -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html" aria-label="Kadraj ana sayfa">
+      <span class="brand__mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg>
+      </span>
+      Kadraj
+    </a>
+
+    <nav class="primary-nav" aria-label="Ana menü">
+      <ul>
+        <li><a href="index.html" class="is-active">Ana Sayfa</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="misyon-vizyon.html">Misyon-Vizyon</a></li>
+        <li><a href="urunlerimiz.html">Ürünlerimiz</a></li>
+        <li><a href="birimlerimiz.html">Birimlerimiz</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+        <li><a href="istatistik.html">İstatistik</a></li>
+        <li><a href="admin.html">Yönetim</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" aria-label="Yapımlarda ara">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      </button>
+      <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="mobileNav">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="misyon-vizyon.html">Misyon-Vizyon</a>
+    <a href="urunlerimiz.html">Ürünlerimiz</a>
+    <a href="birimlerimiz.html">Birimlerimiz</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="istatistik.html">İstatistik</a>
+    <a href="admin.html">Yönetim</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ========================= HERO ========================= -->
+  <section class="hero" aria-label="Bu haftanın seçkisi" data-hero-carousel>
+    <div class="hero__media">
+      <img data-hero-image src="img/hero.jpg" alt="Gece Bulvarı için şablon görseli" width="1600" height="900">
+    </div>
+    <div class="hero__scrim" aria-hidden="true"></div>
+
+    <div class="wrap hero__inner" data-hero-content>
+      <p class="hero__badge">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+        Bu haftanın seçkisi / Kadraj
+      </p>
+      <h1 id="hero-title" data-hero-title>Gece Bulvarı</h1>
+      <div class="hero__meta">
+        <span class="score" data-hero-genre>Gerilim</span>
+        <span class="dot-sep">•</span>
+        <span data-hero-year>2026</span>
+        <span class="dot-sep">•</span>
+        <span class="chip chip--rating" data-hero-type>Dizi</span>
+      </div>
+      <p class="hero__synopsis" data-hero-description>Karanlık tüm kıyıyı yutarken bir dedektif, ışıkların söndüğünü gören son kişinin izini sürer. Hafızasıyla yarıştığı bu gecede her sokak yeni bir tanık, her tanık yeni bir sır saklamaktadır.</p>
+      <div class="hero__actions">
+        <a class="btn-cta btn-primary" data-hero-link href="title.html?id=gece-bulvari">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg>
+          Yapımı incele
+        </a>
+        <a class="btn-cta btn-glass" data-hero-link href="title.html?id=gece-bulvari">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 11v5"/><path d="M12 7.6h.01"/></svg>
+          Ayrıntıları gör
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-carousel-controls" aria-label="Slayt kontrolleri">
+      <button class="hero-carousel-arrow" type="button" data-hero-previous aria-label="Önceki yapım">←</button>
+      <div class="hero-carousel-dots" aria-label="Yapım seçimi">
+        <button class="hero-carousel-dot is-active" type="button" data-hero-go-to="0" aria-label="1. yapım" aria-current="true"></button>
+        <button class="hero-carousel-dot" type="button" data-hero-go-to="1" aria-label="2. yapım" aria-current="false"></button>
+        <button class="hero-carousel-dot" type="button" data-hero-go-to="2" aria-label="3. yapım" aria-current="false"></button>
+        <button class="hero-carousel-dot" type="button" data-hero-go-to="3" aria-label="4. yapım" aria-current="false"></button>
+        <button class="hero-carousel-dot" type="button" data-hero-go-to="4" aria-label="5. yapım" aria-current="false"></button>
+      </div>
+      <button class="hero-carousel-arrow" type="button" data-hero-next aria-label="Sonraki yapım">→</button>
+      <button class="hero-carousel-pause" type="button" data-hero-pause aria-pressed="false">Duraklat</button>
+      <span class="hero-carousel-count" data-hero-count aria-live="polite">1 / 5</span>
+    </div>
+
+    <div class="hero__cue" aria-hidden="true">
+      Aşağı kaydır
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+  </section>
+
+  <!-- ========================= TRENDING ROW ========================= -->
+  <section class="section" id="trending" aria-labelledby="trending-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Öne çıkan yapımlar</p>
+          <h2 id="trending-title">Seçkiden yapımlar</h2>
+        </div>
+        <div class="scroll-ctrls" aria-hidden="true">
+          <button class="icon-btn" type="button" data-scroll="prev" data-target="trendingRow" aria-label="Yapımları sola kaydır">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6l-6 6 6 6"/></svg>
+          </button>
+          <button class="icon-btn" type="button" data-scroll="next" data-target="trendingRow" aria-label="Yapımları sağa kaydır">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <div class="snap-row" id="trendingRow" tabindex="0" role="list" aria-label="Öne çıkan yapımlar">
+        <article class="rank-card" role="listitem">
+          <span class="rank-card__num" aria-hidden="true">1</span>
+          <div class="rank-card__body">
+            <div class="rank-card__poster">
+              <span class="rank-card__flag">Yeni</span>
+              <img src="img/t1.jpg" alt="Gece Bulvarı yapım afişi" width="500" height="750" loading="lazy">
+              <button class="rank-card__play" type="button" aria-label="Gece Bulvarı yapımını aç"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span></button>
+            </div>
+            <div class="rank-card__meta"><h3>Gece Bulvarı</h3><p>Gerilim · Dizi</p></div>
+          </div>
+        </article>
+
+        <article class="rank-card" role="listitem">
+          <span class="rank-card__num" aria-hidden="true">2</span>
+          <div class="rank-card__body">
+            <div class="rank-card__poster">
+              <img src="img/t2.jpg" alt="Uzun Gerçek yapım görseli" width="500" height="750" loading="lazy">
+              <button class="rank-card__play" type="button" aria-label="Uzun Gerçek yapımını aç"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span></button>
+            </div>
+            <div class="rank-card__meta"><h3>Uzun Gerçek</h3><p>Drama · Film</p></div>
+          </div>
+        </article>
+
+        <article class="rank-card" role="listitem">
+          <span class="rank-card__num" aria-hidden="true">3</span>
+          <div class="rank-card__body">
+            <div class="rank-card__poster">
+              <span class="rank-card__flag rank-card__flag--gold">Seçki</span>
+              <img src="img/t3.jpg" alt="Mükemmeliyetçi yapım görseli" width="500" height="750" loading="lazy">
+              <button class="rank-card__play" type="button" aria-label="Mükemmeliyetçi yapımını aç"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span></button>
+            </div>
+            <div class="rank-card__meta"><h3>Mükemmeliyetçi</h3><p>Bilim Kurgu · Dizi</p></div>
+          </div>
+        </article>
+
+        <article class="rank-card" role="listitem">
+          <span class="rank-card__num" aria-hidden="true">4</span>
+          <div class="rank-card__body">
+            <div class="rank-card__poster">
+              <img src="img/t4.jpg" alt="Liman Salonu yapım görseli" width="500" height="750" loading="lazy">
+              <button class="rank-card__play" type="button" aria-label="Liman Salonu yapımını aç"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span></button>
+            </div>
+            <div class="rank-card__meta"><h3>Liman Salonu</h3><p>Müzik · Film</p></div>
+          </div>
+        </article>
+
+        <article class="rank-card" role="listitem">
+          <span class="rank-card__num" aria-hidden="true">5</span>
+          <div class="rank-card__body">
+            <div class="rank-card__poster">
+              <img src="img/t5.jpg" alt="Mesai Sonrası Şehir yapım görseli" width="500" height="750" loading="lazy">
+              <button class="rank-card__play" type="button" aria-label="Mesai Sonrası Şehir yapımını aç"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span></button>
+            </div>
+            <div class="rank-card__meta"><h3>Mesai Sonrası Şehir</h3><p>Gerilim · Dizi</p></div>
+          </div>
+        </article>
+
+        <article class="rank-card" role="listitem">
+          <span class="rank-card__num" aria-hidden="true">6</span>
+          <div class="rank-card__body">
+            <div class="rank-card__poster">
+              <span class="rank-card__flag">Yeni</span>
+              <img src="img/t6.jpg" alt="Gümüş Perde Günlükleri yapım görseli" width="500" height="750" loading="lazy">
+              <button class="rank-card__play" type="button" aria-label="Gümüş Perde Günlükleri yapımını aç"><span><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span></button>
+            </div>
+            <div class="rank-card__meta"><h3>Gümüş Perde Günlükleri</h3><p>Belgesel · Film</p></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= GENRES ========================= -->
+  <section class="section section--tight" id="genres" aria-labelledby="genres-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Her güne bir hikâye</p>
+          <h2 id="genres-title">Türe göre keşfet</h2>
+        </div>
+        <p>Belgeselden gerilime, farklı türlerdeki yapımları keşfedin.</p>
+      </div>
+
+      <div class="genre-grid reveal">
+        <a class="genre-tile tile-thriller" href="urunlerimiz.html?tur=gerilim">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7z"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Gerilim</h3><span>2 yapım</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-doc" href="urunlerimiz.html?tur=belgesel">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 2.5 15 0 18M12 3c-2.5 2.5-2.5 15 0 18"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Belgesel</h3><span>1 yapım</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-comedy" href="urunlerimiz.html?tur=komedi">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><path d="M9 9h.01M15 9h.01"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Komedi</h3><span>Seçkide yok</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-scifi" href="urunlerimiz.html?tur=bilim-kurgu">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M4.2 7l2.6 1.5M17.2 15.5l2.6 1.5M19.8 7l-2.6 1.5M6.8 15.5 4.2 17M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Z"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Bilim Kurgu</h3><span>1 yapım</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-drama" href="urunlerimiz.html?tur=drama">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h7v14H5a1 1 0 0 1-1-1z"/><path d="M13 5h7v13a1 1 0 0 1-1 1h-6z"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Drama</h3><span>1 yapım</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-kids" href="urunlerimiz.html?tur=cocuk-ve-aile">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M5 21c1.2-3.5 4-5 7-5s5.8 1.5 7 5"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Çocuk ve Aile</h3><span>Seçkide yok</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-concert" href="urunlerimiz.html?tur=muzik">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Müzik</h3><span>1 yapım</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+        <a class="genre-tile tile-anime" href="urunlerimiz.html?tur=anime">
+          <svg class="genre-tile__ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3c5 0 9 3.6 9 8 0 2.4-1.4 4.2-3 5l1 4-4-2.2c-.9.2-2 .2-3 .2-5 0-9-3.6-9-7.2S7 3 12 3Z"/></svg>
+          <div class="genre-tile__bottom">
+            <div><h3>Anime</h3><span>Seçkide yok</span></div>
+            <span class="genre-tile__arrow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= SPOTLIGHT ========================= -->
+  <section class="section" id="spotlight" aria-labelledby="spotlight-title">
+    <div class="wrap">
+      <div class="spotlight">
+        <figure class="spotlight__figure reveal">
+          <img src="img/spotlight.jpg" alt="Mükemmeliyetçi yapımından sinema salonu görüntüsü" width="1000" height="1200">
+          <span class="chip chip--gold spotlight__ep">Dizi · Bilim Kurgu · 2026</span>
+          <a class="spotlight__play" href="title.html?id=mukemmeliyetci" aria-label="Mükemmeliyetçi yapımını incele">
+            <span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span>
+            Tanıtımı incele
+          </a>
+        </figure>
+
+        <div class="spotlight__body reveal" data-delay="1">
+          <p class="eyebrow">Editörün seçkisi</p>
+          <h2 id="spotlight-title">Mükemmeliyetçi</h2>
+          <div class="spotlight__stats">
+            <span class="chip chip--gold">Bilim Kurgu</span>
+            <span class="chip">2026</span>
+            <span class="chip chip--rating">Dizi</span>
+            <span class="chip">7 bölüm</span>
+          </div>
+          <p>Kusursuz görünen bir restorasyon projesindeki küçük bir hata, genç bir mimarı beklenmedik bir gizemin içine çeker. Her bölümde başka bir ayrıntı, hikâyenin yönünü değiştirir.</p>
+          <div class="spotlight__cast">
+            <div class="cast-stack" aria-hidden="true">
+              <img src="img/cast1.jpg" alt="">
+              <img src="img/cast2.jpg" alt="">
+              <img src="img/cast3.jpg" alt="">
+              <img src="img/cast4.jpg" alt="">
+            </div>
+            <small>Yapım türü: <b>Dizi</b> · <b>Bilim Kurgu</b> · <b>2026</b></small>
+          </div>
+          <div class="spotlight__actions">
+            <a class="btn-cta btn-primary" href="title.html">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg>
+              Yapımı incele
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= ANNOUNCEMENTS ========================= -->
+  <section class="section home-announcements" id="announcements" aria-labelledby="announcements-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Kadraj’dan haberler</p>
+          <h2 id="announcements-title">Duyurular ve kampanyalar</h2>
+        </div>
+      </div>
+      <div class="home-announcement-grid" id="home-announcement-list" aria-live="polite"></div>
+      <div class="home-announcements__more">
+        <a class="btn-cta btn-ghost" href="duyurular.html">Daha fazla duyuru <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+  <dialog class="home-announcement-dialog" id="home-announcement-dialog" aria-labelledby="home-announcement-title">
+    <article class="home-announcement-modal">
+      <header class="home-announcement-modal__head">
+        <p class="eyebrow" id="home-announcement-category">Duyuru</p>
+        <button class="home-announcement-close" type="button" aria-label="Duyuruyu kapat">×</button>
+      </header>
+      <h2 id="home-announcement-title"></h2>
+      <p class="home-announcement-modal__content" id="home-announcement-content"></p>
+      <div class="announcement-attachment-list announcement-attachment-list--modal" id="home-announcement-attachments"></div>
+    </article>
+  </dialog>
+
+  <!-- ========================= DEVICES ========================= -->
+  <section class="section devices" id="devices" aria-labelledby="devices-title">
+    <div class="wrap">
+      <div class="devices__head reveal">
+        <p class="eyebrow" style="justify-content:center;">Her ekranda Kadraj</p>
+        <h2 id="devices-title">Her cihazdan keşfet</h2>
+        <p>Kadraj arayüzü telefon, tablet ve bilgisayarda rahatça kullanılacak şekilde tasarlanmıştır.</p>
+      </div>
+
+      <div class="device-grid reveal">
+        <div class="device-card">
+          <span class="device-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></span>
+          <h3>Akıllı TV</h3>
+          <p>Büyük ekranlarda rahat kullanım</p>
+        </div>
+        <div class="device-card">
+          <span class="device-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg></span>
+          <h3>Telefon</h3>
+          <p>Mobil cihazlarla uyumlu</p>
+        </div>
+        <div class="device-card">
+          <span class="device-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M2 21h20"/></svg></span>
+          <h3>Bilgisayar</h3>
+          <p>Güncel tarayıcılarla kullanım</p>
+        </div>
+        <div class="device-card">
+          <span class="device-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 18h6"/></svg></span>
+          <h3>Tablet</h3>
+          <p>Tablet ekranlarına uyumlu</p>
+        </div>
+        <div class="device-card">
+          <span class="device-card__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12a3 3 0 0 1 3 3l1 6a2.5 2.5 0 0 1-4.6 1.4L16 16H8l-2.4 2.4A2.5 2.5 0 0 1 1 17l1-6a3 3 0 0 1 3-3Z"/><path d="M8 12h.01M6 10v4"/></svg></span>
+          <h3>Oyun konsolu</h3>
+          <p>Konsol uygulaması sunulmaz</p>
+        </div>
+      </div>
+
+      <p class="devices__foot reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v11M8 10l4 4 4-4M5 20h14"/></svg>
+        Sayfa düzeni telefon, tablet ve bilgisayar ekranlarına uyum sağlar.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========================= VOICES / STATS ========================= -->
+  <section class="section voices" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="stats-strip reveal">
+        <div class="stat"><b id="home-production-count">6</b><span>Toplam yapım</span></div>
+        <div class="stat"><b id="home-series-count">3</b><span>Dizi</span></div>
+        <div class="stat"><b id="home-film-count">3</b><span>Film</span></div>
+        <div class="stat"><b id="home-genre-count">6</b><span>Farklı tür</span></div>
+      </div>
+
+      <div class="section-head reveal">
+        <div>
+          <p class="eyebrow">Hikâye meraklılarının seçkisi</p>
+          <h2 id="voices-title">Her hikâyede yeni bir dünya</h2>
+        </div>
+      </div>
+
+      <div class="voice-grid reveal">
+        <figure class="voice">
+          <div class="voice__stars" aria-label="5 üzerinden 5 yıldız">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+          </div>
+          <p>“Gece sahnelerinin atmosferi çok etkileyici. Gece Bulvarı tek başına bile merak uyandırıyor.”</p>
+          <figcaption class="voice__who">
+            <img src="img/cast5.jpg" alt="Okur Dana R. portresi">
+            <span><b>Dana R.</b><span>Kadraj okuru · 2 yıldır</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="voice">
+          <div class="voice__stars" aria-label="5 üzerinden 5 yıldız">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+          </div>
+          <p>“Yapım tanıtımları çok anlaşılır. Aradığım türdeki hikâyeleri kolayca bulabiliyorum.”</p>
+          <figcaption class="voice__who">
+            <img src="img/cast3.jpg" alt="Okur Malik T. portresi">
+            <span><b>Malik T.</b><span>Kadraj okuru · 1 yıldır</span></span>
+          </figcaption>
+        </figure>
+
+        <figure class="voice">
+          <div class="voice__stars" aria-label="5 üzerinden 5 yıldız">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 2.9 6.26L22 9.27l-5 4.87L18.18 21 12 17.27 5.82 21 7 14.14l-5-4.87 7.1-1.01L12 2Z"/></svg>
+          </div>
+          <p>“Liman Salonu seçkisi ve müzik temalı yapımlar hoşuma gitti. Yeni hikâyeler keşfetmek kolay.”</p>
+          <figcaption class="voice__who">
+            <img src="img/cast2.jpg" alt="Okur Priya S. portresi">
+            <span><b>Priya S.</b><span>Kadraj okuru · 3 yıldır</span></span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FAQ ========================= -->
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="faq-wrap">
+        <div class="faq-aside reveal">
+          <p class="eyebrow">Merak edilenler</p>
+          <h2 id="faq-title">Sıkça sorulan sorular</h2>
+          <p>Kadraj seçkisi ve proje hakkında merak ettiklerinizin yanıtlarını burada bulabilirsiniz.</p>
+          <a class="btn-cta btn-ghost" href="iletisim.html">
+            İletişim sayfasına git
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+
+        <div class="accordion reveal" data-delay="1" id="faqAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq1h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq1" aria-expanded="false" aria-controls="fq1">Kadraj’da film veya dizi izleyebilir miyim?</button>
+            </h3>
+            <div id="fq1" class="accordion-collapse collapse" aria-labelledby="fq1h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Hayır. Kadraj, yapımları tanıtan eğitim amaçlı bir projedir; video yayını veya ücretli abonelik sunulmaz.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq2h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq2" aria-expanded="false" aria-controls="fq2">Yapımlar gerçek mi?</button>
+            </h3>
+            <div id="fq2" class="accordion-collapse collapse" aria-labelledby="fq2h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Hayır. Yapım adları ve tanıtım içerikleri proje kapsamında kurgulanmıştır.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq3h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq3" aria-expanded="false" aria-controls="fq3">Katalogda kaç yapım bulunuyor?</button>
+            </h3>
+            <div id="fq3" class="accordion-collapse collapse" aria-labelledby="fq3h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Katalogda üç film ve üç dizi olmak üzere toplam altı yapım yer alır.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq4h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq4" aria-expanded="false" aria-controls="fq4">Yapımları çevrimdışı izleyebilir miyim?</button>
+            </h3>
+            <div id="fq4" class="accordion-collapse collapse" aria-labelledby="fq4h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Hayır. Yapım sayfalarındaki bölüm başlıkları, görselleri ve kısa açıklamalar tanıtım içeriğidir; sitede video yayını veya indirme özelliği bulunmaz.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq5h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq5" aria-expanded="false" aria-controls="fq5">Kadraj ücretli mi?</button>
+            </h3>
+            <div id="fq5" class="accordion-collapse collapse" aria-labelledby="fq5h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Hayır. Kadraj eğitim amacıyla hazırlanmış bir film ve dizi tanıtım projesidir; satın alma veya abonelik yoktur.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq6h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq6" aria-expanded="false" aria-controls="fq6">Kadraj’da hangi yapımlar var?</button>
+            </h3>
+            <div id="fq6" class="accordion-collapse collapse" aria-labelledby="fq6h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Seçkide Gece Bulvarı, Uzun Gerçek, Mükemmeliyetçi, Liman Salonu, Mesai Sonrası Şehir ve Gümüş Perde Günlükleri bulunur.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header" id="fq7h">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#fq7" aria-expanded="false" aria-controls="fq7">Sezon ve bölüm bilgileri nasıl düzenlenir?</button>
+            </h3>
+            <div id="fq7" class="accordion-collapse collapse" aria-labelledby="fq7h" data-bs-parent="#faqAccordion">
+              <div class="accordion-body">Yönetim panelindeki Yapım Detayları bölümünde yapımı aratın; sezon ve her sezonun bölüm sayısını belirleyin. Ardından sezonu ve bölümü seçerek başlık ile açıklamayı düzenleyip kaydedin. Katalogdaki mevcut yapımların bölüm bilgileri hazır gelir; yeni eklenen bölümlerin başlık ve açıklama alanları boş başlar.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Kadraj ana sayfa">
+          <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.53.85l10.5-6.5a1 1 0 0 0 0-1.7L9.53 4.65A1 1 0 0 0 8 5.5Z"/></svg></span>
+          Kadraj
+        </a>
+        <p>Bir sahne. Bir hikâye. Bakışını değiştiren bir dünya.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <label for="nlEmail">Yeni hikâyelerden haberdar olun</label>
+          <div class="newsletter__field">
+            <input type="email" id="nlEmail" name="email" placeholder="ornek@eposta.com" autocomplete="email" required aria-describedby="nlMsg">
+            <button class="btn-cta btn-primary" type="submit">Kaydol</button>
+          </div>
+          <p class="newsletter__msg" id="nlMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <nav class="footer-col" aria-label="Yapımlar">
+        <h4>Yapımlar</h4>
+        <a href="#trending">Seçkiden yapımlar</a>
+        <a href="#genres">Türlere göre keşfet</a>
+        <a href="#spotlight">Editörün seçkisi</a>
+        <a href="urunlerimiz.html">Tüm yapımlar</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Keşfet">
+        <h4>Keşfet</h4>
+        <a href="hakkimizda.html">Hakkımızda</a>
+        <a href="misyon-vizyon.html">Misyon-Vizyon</a>
+        <a href="urunlerimiz.html">Ürünlerimiz</a>
+        <a href="birimlerimiz.html">Birimlerimiz</a>
+      </nav>
+
+      <nav class="footer-col" aria-label="Bize ulaşın">
+        <h4>Bize ulaşın</h4>
+        <a href="iletisim.html">İletişim</a>
+        <a href="istatistik.html">İstatistik</a>
+        <a href="admin.html">Yönetim paneli</a>
+        <a href="misyon-vizyon.html">Misyon ve vizyonumuz</a>
+        <a href="iletisim.html">Bize yazın</a>
+      </nav>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="credit">© 2026 Kadraj. Eğitim amaçlı kurgusal film ve dizi tanıtım projesi. Video yayını ve satış yapılmaz.</p>
+      <div class="footer-social">
+        <a href="#" aria-label="Kadraj X hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h7l4.8 6.3L18.9 2Zm-2.4 18h1.9L7.6 4H5.6l10.9 16Z"/></svg></a>
+        <a href="#" aria-label="Kadraj Instagram hesabı"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="Kadraj YouTube hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 12s0-3.4-.4-5a2.6 2.6 0 0 0-1.8-1.8C19 4.8 12 4.8 12 4.8s-7 0-8.8.4A2.6 2.6 0 0 0 1.4 7C1 8.6 1 12 1 12s0 3.4.4 5a2.6 2.6 0 0 0 1.8 1.8c1.8.4 8.8.4 8.8.4s7 0 8.8-.4A2.6 2.6 0 0 0 22.6 17c.4-1.6.4-5 .4-5ZM10 15.5v-7l6 3.5-6 3.5Z"/></svg></a>
+        <a href="#" aria-label="Kadraj TikTok hesabı"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 2.3 1.7 3.9 4 4.1v2.7c-1.4.1-2.7-.3-4-1v6.4a5.9 5.9 0 1 1-5.9-5.9c.3 0 .6 0 .9.1v2.9a3 3 0 1 0 2.1 2.9V3h2.9Z"/></svg></a>
+      </div>
+      <select class="lang-select" aria-label="Dil">
+        <option>Türkçe</option>
+      </select>
+    </div>
+  </div>
+</footer>
+
+<script src="js/vendor/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
